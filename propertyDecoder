@@ -1,0 +1,33 @@
+class Employee:
+
+    def __init__(self, fname, lname):
+        self.fname = fname
+        self.lname = lname
+
+    # Getter
+    @property
+    def name(self):
+        return f"{self.fname} {self.lname}"
+
+    # Setter
+    @name.setter
+    def name(self, value):
+        self.fname = value.split(" ")[0]
+        self.lname = value.split(" ")[1]
+
+
+e = Employee("Harry", "Khan")
+
+print(e.name)
+
+class Number:
+
+    def __init__(self, n):
+        self.n = n
+
+    def __add__(self, other):
+        return self.n + other.n
+n = Number(10)
+m = Number(20)#thi calss defuat contrscutr
+
+print(n + m)

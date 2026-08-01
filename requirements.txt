@@ -1,0 +1,9 @@
+requests
+matplotlib
+numpy
+pygame
+gTTS
+edge-tts
+SpeechRecognition
+google-genai
+pyttsx3
